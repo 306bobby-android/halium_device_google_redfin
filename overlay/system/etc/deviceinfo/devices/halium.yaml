@@ -18,4 +18,6 @@ FP4:
     - false
   MirAndroidPlatformClientEglFlush:
     - "!/usr/bin/unity8,!/usr/bin/lomiri,all"
+  OfonoPlugin: binder
+  OfonoImplementsIms: true
 

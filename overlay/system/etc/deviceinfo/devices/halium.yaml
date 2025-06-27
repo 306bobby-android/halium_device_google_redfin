@@ -18,4 +18,4 @@ FP4:
     - false
   MirAndroidPlatformClientEglFlush:
     - "!/usr/bin/unity8,!/usr/bin/lomiri,all"
-
+  FilesystemEncryption: true

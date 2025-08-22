@@ -19,3 +19,5 @@ FP4:
   MirAndroidPlatformClientEglFlush:
     - "!/usr/bin/unity8,!/usr/bin/lomiri,all"
   FilesystemEncryption: true
+  OfonoPlugin: binder
+  OfonoImplementsIms: true

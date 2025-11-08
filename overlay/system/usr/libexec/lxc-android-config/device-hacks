@@ -19,3 +19,6 @@ setprop ctl.stop time_daemon
 # Set schedtune boost
 echo 20 > /sys/fs/cgroup/schedtune/schedtune.boost
 echo 1 > /sys/fs/cgroup/schedtune/schedtune.prefer_idle
+
+# Silence Android init failing to find a QCOM service for cacert management
+systemctl start dummy_cacert.service

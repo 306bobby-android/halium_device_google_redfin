@@ -27,5 +27,11 @@ elif [ -e /sys/fs/cgroup/user.slice/schedtune.boost ]; then
     echo 1 > /sys/fs/cgroup/schedtune/schedtune.prefer_idle
 fi
 
+# binfmt_misc support
+if ! mountpoint -q /proc/sys/fs/binfmt_misc; then
+    mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc
+    systemctl restart systemd-binfmt.service
+fi
+
 # Silence Android init failing to find a QCOM service for cacert management
 systemctl start dummy_cacert.service

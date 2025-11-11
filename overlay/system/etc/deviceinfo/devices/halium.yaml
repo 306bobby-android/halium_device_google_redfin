@@ -21,3 +21,4 @@ FP4:
   FilesystemEncryption: true
   OfonoPlugin: binder
   OfonoImplementsIms: true
+  RepowerdQtiPerfBooster: true

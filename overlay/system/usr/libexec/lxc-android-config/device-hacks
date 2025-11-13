@@ -24,7 +24,7 @@ if [ -e /sys/fs/cgroup/schedtune/schedtune.boost ]; then
 # cgroup v2 (24.04)
 elif [ -e /sys/fs/cgroup/user.slice/schedtune.boost ]; then
     echo 20 > /sys/fs/cgroup/user.slice/schedtune.boost
-    echo 1 > /sys/fs/cgroup/schedtune/schedtune.prefer_idle
+    echo 1 > /sys/fs/cgroup/user.slice/schedtune.prefer_idle
 fi
 
 # binfmt_misc support

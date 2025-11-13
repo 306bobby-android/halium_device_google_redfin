@@ -4,7 +4,7 @@ After=lxc-android-config.service
 
 [Service]
 Type=notify
-ExecStart=/usr/sbin/dummy_cacert
+ExecStart=/opt/halium-overlay/usr/sbin/dummy_cacert
 Restart=always
 TimeoutStartSec=60
 # Sandboxing

@@ -1,11 +1,10 @@
-FP4:
+redfin:
   Names:
-    - fp4
-    - FP4
-    - Fairphone 4
-  PrettyName: Fairphone 4
+    - redfin
+    - Pixel 5
+  PrettyName: Pixel 5
   DeviceType: phone
-  GridUnit: 21
+  GridUnit: 24
   SupportedOrientations:
     - Portrait
     - Landscape

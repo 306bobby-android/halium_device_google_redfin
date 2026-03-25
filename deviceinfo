@@ -1,12 +1,36 @@
-deviceinfo_name="Fairphone 4"
-deviceinfo_manufacturer="Fairphone"
-deviceinfo_codename="fp4"
+# Pixel 5 (redfin) deviceinfo - Baseline Test
+
+deviceinfo_name="Pixel 5"
+deviceinfo_manufacturer="google"
+deviceinfo_codename="redfin"
 deviceinfo_arch="aarch64"
-deviceinfo_kernel_source="https://gitlab.com/ubports/porting/reference-device-ports/android11/fairphone-4/kernel-fairphone-sm7225.git"
-deviceinfo_kernel_source_branch="halium-11.0"
-deviceinfo_kernel_defconfig="ubports_fp4_defconfig"
-deviceinfo_kernel_cmdline="console=ttyMSM0,115200,n8 earlycon=msm_geni_serial,0x888000 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 androidboot.usbcontroller=a600000.dwc3 swiotlb=2048 cgroup.memory=nokmem,nosocket loop.max_part=7 buildvariant=user console=tty0 systempart=/dev/mapper/system"
+
+# Kernel - Stock Baseline
+deviceinfo_kernel_source="https://github.com/LineageOS/android_kernel_google_redbull"
+deviceinfo_kernel_source_branch="lineage-18.1"
+deviceinfo_kernel_defconfig="redbull_defconfig"
+deviceinfo_kernel_cmdline="console=tty0 console=ttyMSM0,115200n8 androidboot.console=ttyMSM0 printk.devkmsg=on msm_rtb.filter=0x237 ehci-hcd.park=3 service_locator.enable=1 androidboot.memcg=1 cgroup.memory=nokmem lpm_levels.sleep_disabled=1 usbcore.autosuspend=7 androidboot.usbcontroller=a600000.dwc3 swiotlb=2048 androidboot.boot_devices=soc/1d84000.ufshc loop.max_part=7 snd_soc_cs35l41_i2c.async_probe=1 i2c_qcom_geni.async_probe=1 st21nfc.async_probe=1 spmi_pmic_arb.async_probe=1 ufs_qcom.async_probe=1 buildvariant=user systempart=/dev/mapper/system"
+deviceinfo_kernel_llvm_compile="true"
 deviceinfo_kernel_clang_compile="true"
+
+# Boot Image
+deviceinfo_bootimg_header_version="3"
+deviceinfo_bootimg_os_version="11"
+deviceinfo_bootimg_os_patch_level="2021-10"
+deviceinfo_bootimg_partition_size="100663296"
+deviceinfo_ramdisk_compression="lz4"
+
+# DTB / DTBO (Build from source to verify upstream works)
+deviceinfo_dtb="google/qcom-base/lito-v2.dtb"
+deviceinfo_dtbo="google/lito-v2-redfin-pvt-overlay.dtbo google/lito-v2-redfin-dvt-overlay.dtbo google/lito-v2-redfin-proto1_1-overlay.dtbo"
+
+# Partitioning
+deviceinfo_has_recovery_partition="false"
+deviceinfo_rootfs_image_sector_size="4096"
+deviceinfo_use_overlaystore="true"
+deviceinfo_halium_version="11"
+
+# Flash Offsets
 deviceinfo_flash_pagesize="4096"
 deviceinfo_flash_offset_base="0x00000000"
 deviceinfo_flash_offset_kernel="0x00008000"
@@ -14,15 +38,3 @@ deviceinfo_flash_offset_ramdisk="0x01000000"
 deviceinfo_flash_offset_second="0x00000000"
 deviceinfo_flash_offset_tags="0x00000100"
 deviceinfo_flash_offset_dtb="0x01f00000"
-deviceinfo_bootimg_qcdt="false"
-deviceinfo_bootimg_header_version="2"
-deviceinfo_bootimg_os_version="11"
-deviceinfo_bootimg_os_patch_level="2021-01"
-deviceinfo_bootimg_prebuilt_dtb="fairphone-fp4.dtb"
-deviceinfo_bootimg_partition_size="100663296"
-deviceinfo_prebuilt_dtbo="dtbo.img"
-deviceinfo_has_recovery_partition="true"
-deviceinfo_recovery_partition_size="100663296"
-deviceinfo_rootfs_image_sector_size="4096"
-deviceinfo_use_overlaystore="true"
-deviceinfo_halium_version="11"
